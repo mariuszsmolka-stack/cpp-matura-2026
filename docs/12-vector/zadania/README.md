@@ -10,6 +10,10 @@ Potrafisz już zapisywać elementy w `vector`. Teraz połączysz te operacje w r
 
 To dodatkowy zbiór ćwiczeń do rozdziału 12. Nie zastępuje lekcji teoretycznych. Zadania rozwijają umiejętności przydatne podczas przygotowań do matury rozszerzonej: dokładne czytanie formatu danych, dobór indeksów, analizę ciągów i sprawdzanie wyników. Są to zadania autorskie, a nie zadania z arkusza CKE.
 
+## Mini sprawdzian z podstaw
+
+[Vector - podstawy - sprawdź, co już umiesz]({{ '/12-vector/mini-sprawdzian-podstawy.html' | relative_url }}) to osobny zestaw sześciu zadań bez rozwiązań. Wystarczą podstawy jednowymiarowego `vector`, warunki i pętle.
+
 ## Trzy poziomy
 
 - [Podstawy i indeksy - zadania 1-5]({{ '/12-vector/zadania/01-podstawy-i-indeksy.html' | relative_url }}): konkretne miejsca, sąsiedzi i fragmenty ciągu.

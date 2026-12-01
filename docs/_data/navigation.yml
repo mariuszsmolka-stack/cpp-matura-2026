@@ -202,6 +202,8 @@ sections:
         url: "12-vector/02-dodawanie-i-usuwanie-elementow.md"
       - title: "Przechodzenie i przetwarzanie"
         url: "12-vector/03-przechodzenie-i-przetwarzanie.md"
+      - title: "Vector - podstawy - sprawdź, co już umiesz"
+        url: "12-vector/mini-sprawdzian-podstawy.md"
       - title: "Wstawianie i usuwanie ze środka"
         url: "12-vector/04-wstawianie-i-usuwanie-ze-srodka.md"
       - title: "`vector` i funkcje"

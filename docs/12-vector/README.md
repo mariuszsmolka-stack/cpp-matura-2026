@@ -42,6 +42,10 @@ flowchart TD
 6. [`vector` struktur](06-vector-struktur.md)
 7. [`vector` dwuwymiarowy](07-vector-dwuwymiarowy.md)
 
+## Mini sprawdzian z podstaw
+
+[Vector - podstawy - sprawdź, co już umiesz]({{ '/12-vector/mini-sprawdzian-podstawy.html' | relative_url }}) - sześć zadań na trzech poziomach, po pierwszych trzech lekcjach rozdziału. Zadania nie zawierają rozwiązań.
+
 ## Materiał nieobowiązkowy
 
 - [Pojemność i iteratory - materiał nieobowiązkowy](08-pojemnosc-i-iteratory-material-nieobowiazkowy.md)
